@@ -1,0 +1,28 @@
+# Android NDK build outputs
+obj/
+libs/
+*.o
+*.d
+jni/lib/libembree3.a
+
+# IDE and local build outputs
+build/
+out/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
